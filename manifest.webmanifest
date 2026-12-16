@@ -1,1 +1,201 @@
-{"name":"CIVILS PYQ","short_name":"CIVILS PYQ","description":"UPSC Prelims and Mains practice workspace","start_url":"./index.html","display":"standalone","background_color":"#f4f7fa","theme_color":"#102b46","icons":[{"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+
+window.CIVILS_PYQ_ACTUAL = [];
+
+window.CIVILS_PYQ_PRACTICE = [
+  {
+    id: "POL-P001",
+    year: 2026,
+    subject: "Polity",
+    topic: "Preamble",
+    paper: "Prelims",
+    type: "Practice sample",
+    sourceType: "Practice",
+    question: "The Preamble to the Indian Constitution was amended by which Constitutional Amendment?",
+    options: [
+      "24th Amendment",
+      "42nd Amendment",
+      "44th Amendment",
+      "52nd Amendment"
+    ],
+    answer: 1,
+    marks: 2,
+    explanation: "The 42nd Constitutional Amendment Act, 1976 added Socialist, Secular and Integrity to the Preamble."
+  },
+  {
+    id: "POL-P002",
+    year: 2026,
+    subject: "Polity",
+    topic: "Fundamental Rights",
+    paper: "Prelims",
+    type: "Practice sample",
+    sourceType: "Practice",
+    question: "Which Article guarantees equality before law?",
+    options: [
+      "Article 12",
+      "Article 14",
+      "Article 19",
+      "Article 21"
+    ],
+    answer: 1,
+    marks: 2,
+    explanation: "Article 14 guarantees equality before law and equal protection of laws."
+  },
+  {
+    id: "POL-P003",
+    year: 2026,
+    subject: "Polity",
+    topic: "DPSP",
+    paper: "Prelims",
+    type: "Practice sample",
+    sourceType: "Practice",
+    question: "Directive Principles of State Policy are contained in which Part?",
+    options: [
+      "Part II",
+      "Part III",
+      "Part IV",
+      "Part V"
+    ],
+    answer: 2,
+    marks: 2,
+    explanation: "DPSPs are contained in Part IV, Articles 36 to 51."
+  },
+  {
+    id: "POL-P004",
+    year: 2026,
+    subject: "Polity",
+    topic: "Parliament",
+    paper: "Prelims",
+    type: "Practice sample",
+    sourceType: "Practice",
+    question: "Who presides over a joint sitting of Parliament?",
+    options: [
+      "President",
+      "Vice-President",
+      "Speaker of Lok Sabha",
+      "Prime Minister"
+    ],
+    answer: 2,
+    marks: 2,
+    explanation: "The Speaker of Lok Sabha normally presides over a joint sitting under Article 118(4)."
+  },
+  {
+    id: "POL-P005",
+    year: 2026,
+    subject: "Polity",
+    topic: "President",
+    paper: "Prelims",
+    type: "Practice sample",
+    sourceType: "Practice",
+    question: "Which Article provides for the impeachment of the President?",
+    options: [
+      "Article 52",
+      "Article 56",
+      "Article 61",
+      "Article 72"
+    ],
+    answer: 2,
+    marks: 2,
+    explanation: "Article 61 lays down the procedure for impeachment of the President."
+  },
+  {
+    id: "POL-P006",
+    year: 2026,
+    subject: "Polity",
+    topic: "Judiciary",
+    paper: "Prelims",
+    type: "Practice sample",
+    sourceType: "Practice",
+    question: "Which Article empowers the Supreme Court to issue writs for enforcement of Fundamental Rights?",
+    options: [
+      "Article 32",
+      "Article 124",
+      "Article 136",
+      "Article 226"
+    ],
+    answer: 0,
+    marks: 2,
+    explanation: "Article 32 empowers the Supreme Court to issue writs for enforcement of Fundamental Rights."
+  },
+  {
+    id: "POL-P007",
+    year: 2026,
+    subject: "Polity",
+    topic: "Federalism",
+    paper: "Prelims",
+    type: "Practice sample",
+    sourceType: "Practice",
+    question: "Residuary legislative powers in India are vested in:",
+    options: [
+      "State Legislatures",
+      "Parliament",
+      "Supreme Court",
+      "Inter-State Council"
+    ],
+    answer: 1,
+    marks: 2,
+    explanation: "Article 248 and Entry 97 of the Union List vest residuary legislative powers in Parliament."
+  },
+  {
+    id: "POL-P008",
+    year: 2026,
+    subject: "Polity",
+    topic: "Constitutional Bodies",
+    paper: "Prelims",
+    type: "Practice sample",
+    sourceType: "Practice",
+    question: "Which Article provides for the establishment of the Election Commission of India?",
+    options: [
+      "Article 280",
+      "Article 324",
+      "Article 315",
+      "Article 148"
+    ],
+    answer: 1,
+    marks: 2,
+    explanation: "Article 324 provides for the Election Commission's superintendence, direction and control of elections."
+  },
+  {
+    id: "POL-P009",
+    year: 2026,
+    subject: "Polity",
+    topic: "Panchayati Raj",
+    paper: "Prelims",
+    type: "Practice sample",
+    sourceType: "Practice",
+    question: "Which Constitutional Amendment gave constitutional status to Panchayati Raj institutions?",
+    options: [
+      "42nd Amendment",
+      "44th Amendment",
+      "73rd Amendment",
+      "74th Amendment"
+    ],
+    answer: 2,
+    marks: 2,
+    explanation: "The 73rd Amendment Act, 1992 introduced Part IX relating to Panchayats."
+  },
+  {
+    id: "POL-P010",
+    year: 2026,
+    subject: "Polity",
+    topic: "Emergency",
+    paper: "Prelims",
+    type: "Practice sample",
+    sourceType: "Practice",
+    question: "National Emergency is provided under which Article?",
+    options: [
+      "Article 352",
+      "Article 356",
+      "Article 360",
+      "Article 365"
+    ],
+    answer: 0,
+    marks: 2,
+    explanation: "Article 352 provides for National Emergency on grounds of war, external aggression or armed rebellion."
+  }
+];
+
+window.CIVILS_PYQ_QUESTIONS = [
+  ...window.CIVILS_PYQ_ACTUAL,
+  ...window.CIVILS_PYQ_PRACTICE
+];
+
